@@ -1,4 +1,4 @@
-# Spring-Security-
+# Spring-Security-Session Based
 This is a simple Spring Security Project where user can signup and login and perform some operations .
 
 
